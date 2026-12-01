@@ -1,0 +1,8 @@
+#!/bin/bash
+# Runs as root before files are copied: quit a running Sourdine so its
+# files can be replaced. Its settings are kept.
+set -u
+export PATH=/usr/bin:/bin:/usr/sbin:/sbin
+pkill -x Sourdine 2>/dev/null || true
+sleep 1
+exit 0

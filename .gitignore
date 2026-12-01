@@ -1,0 +1,10 @@
+/build/
+/dist/
+/third_party/rnnoise/src/rnnoise_data*.c
+/third_party/rnnoise/src/rnnoise_data*.h
+/testdata/generated/
+/eval-out/
+*.wav
+!testdata/fixtures/*.wav
+.DS_Store
+/sourdine

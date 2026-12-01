@@ -1,0 +1,17 @@
+#!/bin/bash
+# Runs as root after the installer copied Sourdine.app and Sourdine.driver.
+# 1. Reload Core Audio so the "Sourdine" microphone appears.
+# 2. Open Sourdine for the logged-in user.
+set -u
+export PATH=/usr/bin:/bin:/usr/sbin:/sbin
+
+launchctl kickstart -k system/com.apple.audio.coreaudiod 2>/dev/null \
+    || killall coreaudiod 2>/dev/null || true
+
+user="$(stat -f %Su /dev/console 2>/dev/null || true)"
+if [[ -n "$user" && "$user" != "root" && "$user" != "loginwindow" ]]; then
+    uid="$(id -u "$user")"
+    sleep 2 # let coreaudiod come back before the app looks for the mic
+    launchctl asuser "$uid" sudo -u "$user" open -g /Applications/Sourdine.app || true
+fi
+exit 0

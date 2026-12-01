@@ -1,0 +1,3 @@
+libASPL v3.1.2 (commit 47f688ed6bb637ab8b7f4b36864734b2b1f69b6b)
+https://github.com/gavv/libASPL  License: MIT (see LICENSE; LICENSE.apple* cover small parts derived from Apple sample code, permissive)
+Only include/ and src/ are vendored; built by driver/build.sh (no cmake, no code generation: *.g.cpp are pre-generated upstream).

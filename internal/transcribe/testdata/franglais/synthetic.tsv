@@ -1,0 +1,31 @@
+# id	voice	reference	terms (comma-separated English/tech words that must appear)
+s01	Thomas	On va merger la PR avant le daily de demain matin.	merger,PR,daily
+s02	Amélie	Est-ce que tu peux shipper la feature avant la fin du sprint ?	shipper,feature,sprint
+s03	Thomas	Le cluster Kubernetes est down depuis le dernier deploy.	cluster,Kubernetes,down,deploy
+s04	Amélie	Chez Pixelstore, on présente la roadmap au board jeudi.	Pixelstore,roadmap,board
+s05	Thomas	J'ai pushé un fix sur la branche main, tu peux faire la review ?	pushé,fix,main,review
+s06	Amélie	Il faut checker les logs dans Datadog avant le rollback.	checker,logs,Datadog,rollback
+s07	Thomas	Le backlog est trop gros, on doit prioriser les tickets Jira.	backlog,tickets,Jira
+s08	Amélie	On a un call avec le product manager à quinze heures.	call,product manager
+s09	Thomas	La pipeline CI est cassée à cause d'un test flaky.	pipeline,CI,flaky
+s10	Amélie	Je vais faire un quick sync avec l'équipe data sur Slack.	quick sync,data,Slack
+s11	Thomas	Le retailer a reçu le shipping en express via UPS.	retailer,shipping,express,UPS
+s12	Amélie	On doit scaler le backend avant le Black Friday.	scaler,backend,Black Friday
+s13	Thomas	Tu peux me partager le dashboard Grafana du staging ?	dashboard,Grafana,staging
+s14	Amélie	Le onboarding des nouveaux brands passe par le back-office.	onboarding,brands,back-office
+s15	Thomas	J'ai bloqué un slot pour la one-on-one avec mon manager.	slot,one-on-one,manager
+s16	Amélie	Le endpoint de l'API renvoie une erreur cinq cents en production.	endpoint,API
+s17	Thomas	On a fait un post-mortem après l'incident de la semaine dernière.	post-mortem
+s18	Amélie	Il faut mettre à jour le Terraform et redéployer sur AWS.	Terraform,AWS
+s19	Thomas	La feature flag est activée pour cinq pour cent des users.	feature flag,users
+s20	Amélie	Je suis en remote demain, on se voit sur Google Meet.	remote,Google Meet
+s21	Thomas	Le lead dev veut un refacto du code legacy avant la release.	lead dev,refacto,legacy,release
+s22	Amélie	On a un gros churn sur les retailers depuis le nouveau pricing.	churn,retailers,pricing
+s23	Thomas	Envoie-moi le lien GitHub de la pull request.	GitHub,pull request
+s24	Amélie	Le meeting de planning est décalé, le standup aussi.	meeting,planning,standup
+s25	Thomas	On utilise Claude pour générer les tests unitaires en TypeScript.	Claude,TypeScript
+s26	Amélie	Les KPI du dashboard montrent une baisse du GMV ce trimestre.	KPI,dashboard,GMV
+s27	Thomas	Il faut builder l'image Docker et la pousser sur le registry.	builder,Docker,registry
+s28	Amélie	Le scope de la feature a changé, il faut refaire le design.	scope,feature,design
+s29	Thomas	Merci pour le feedback, je fais le follow-up par mail.	feedback,follow-up
+s30	Amélie	Le hotfix est en prod, on peut fermer l'incident.	hotfix,prod
